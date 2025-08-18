@@ -2,6 +2,7 @@ import { useState } from "react";
 import { FiHeart } from "react-icons/fi";
 import { IoEyeOutline } from "react-icons/io5";
 import { FaStar, FaStarHalfAlt, FaRegStar } from "react-icons/fa";
+import Image from 'next/image';
 
 function NewProduct({ rating }:{ rating: number }) {
   const fullStars = Math.floor(rating);
@@ -47,7 +48,7 @@ export default function ProductCarousel() {
                   <IoEyeOutline className="text-black" size={18} />
                  </button>
                 </div>
-              <img src={product.image || "https://via.placeholder.com/140x120?text=No+Image"}alt={product.name} className="w-[140px] h-[120px] object-contain mt-14"/>
+              <Image src={product.image || "https://via.placeholder.com/140x120?text=No+Image"}alt={product.name} className="w-[140px] h-[120px] object-contain mt-14"/>
               {product.isCart && (
                 <button className="mt-4 w-full bg-black text-white rounded text-base font-medium py-2"> Add To Cart</button>)}
               <div className="mt-auto w-full text-left px-3 pb-3">

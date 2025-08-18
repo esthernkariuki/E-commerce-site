@@ -21,6 +21,18 @@ const nextConfig: NextConfig = {
         port: '',
         pathname: '/**',
       },
+      {
+        protocol: 'https',
+        hostname: 'us1.discourse-cdn.com',
+        port: '',
+        pathname: '/**',
+      },
+      {
+       protocol: 'https',
+       hostname: 'encrypted-tbn2.gstatic.com',
+       port: '',
+       pathname: '/**',
+      },
     ],
   },
 };
