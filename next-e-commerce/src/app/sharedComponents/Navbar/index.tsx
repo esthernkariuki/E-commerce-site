@@ -16,4 +16,4 @@ const NavBar = () => {
   );
 };
 
-export
+export default NavBar;
