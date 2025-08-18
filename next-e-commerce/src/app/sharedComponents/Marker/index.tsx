@@ -1,6 +1,6 @@
 import React from "react";
 
-interface MarkerProps {text:String}
+interface MarkerProps {text:string}
 function Marker({text}:MarkerProps){
   return(
   <div className="flex  gap-4 items-center ">
